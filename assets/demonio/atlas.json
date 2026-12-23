@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "image": "folha-original-1170x1560.jpg",
+    "cols": 6,
+    "rows": 6,
+    "cell": {
+      "w": 195,
+      "h": 260
+    },
+    "frameCount": 36,
+    "note": "Atlas recebido dizia 1200x1200/200x200; a imagem enviada tem 1170x1560, entao o recorte foi ajustado para celulas 195x260 mantendo a ordem 0-35."
+  },
+  "animations": {
+    "prep": [
+      "demon_atk_00",
+      "demon_atk_01",
+      "demon_atk_02",
+      "demon_atk_03",
+      "demon_atk_04",
+      "demon_atk_05"
+    ],
+    "dash-slash": [
+      "demon_atk_06",
+      "demon_atk_07",
+      "demon_atk_08",
+      "demon_atk_09",
+      "demon_atk_10",
+      "demon_atk_11"
+    ],
+    "ground-slam": [
+      "demon_atk_12",
+      "demon_atk_13",
+      "demon_atk_14",
+      "demon_atk_15",
+      "demon_atk_16",
+      "demon_atk_17",
+      "demon_atk_18",
+      "demon_atk_19",
+      "demon_atk_20",
+      "demon_atk_21",
+      "demon_atk_22",
+      "demon_atk_23"
+    ],
+    "fire-sweep": [
+      "demon_atk_24",
+      "demon_atk_25",
+      "demon_atk_26",
+      "demon_atk_27",
+      "demon_atk_28",
+      "demon_atk_29"
+    ],
+    "recover": [
+      "demon_atk_30",
+      "demon_atk_31",
+      "demon_atk_32",
+      "demon_atk_33",
+      "demon_atk_34",
+      "demon_atk_35"
+    ],
+    "full-combo": [
+      "demon_atk_00",
+      "demon_atk_01",
+      "demon_atk_02",
+      "demon_atk_03",
+      "demon_atk_04",
+      "demon_atk_05",
+      "demon_atk_06",
+      "demon_atk_07",
+      "demon_atk_08",
+      "demon_atk_09",
+      "demon_atk_10",
+      "demon_atk_11",
+      "demon_atk_12",
+      "demon_atk_13",
+      "demon_atk_14",
+      "demon_atk_15",
+      "demon_atk_16",
+      "demon_atk_17",
+      "demon_atk_18",
+      "demon_atk_19",
+      "demon_atk_20",
+      "demon_atk_21",
+      "demon_atk_22",
+      "demon_atk_23",
+      "demon_atk_24",
+      "demon_atk_25",
+      "demon_atk_26",
+      "demon_atk_27",
+      "demon_atk_28",
+      "demon_atk_29",
+      "demon_atk_30",
+      "demon_atk_31",
+      "demon_atk_32",
+      "demon_atk_33",
+      "demon_atk_34",
+      "demon_atk_35"
+    ]
+  }
+}

@@ -1,0 +1,865 @@
+{
+  "frames": {
+    "dwarf_00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_01": {
+      "frame": {
+        "x": 195,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_02": {
+      "frame": {
+        "x": 390,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_03": {
+      "frame": {
+        "x": 585,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_04": {
+      "frame": {
+        "x": 780,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_05": {
+      "frame": {
+        "x": 975,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_06": {
+      "frame": {
+        "x": 0,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_07": {
+      "frame": {
+        "x": 195,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_08": {
+      "frame": {
+        "x": 390,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_09": {
+      "frame": {
+        "x": 585,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_10": {
+      "frame": {
+        "x": 780,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_11": {
+      "frame": {
+        "x": 975,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_12": {
+      "frame": {
+        "x": 0,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_13": {
+      "frame": {
+        "x": 195,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_14": {
+      "frame": {
+        "x": 390,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_15": {
+      "frame": {
+        "x": 585,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_16": {
+      "frame": {
+        "x": 780,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_17": {
+      "frame": {
+        "x": 975,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_18": {
+      "frame": {
+        "x": 0,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_19": {
+      "frame": {
+        "x": 195,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_20": {
+      "frame": {
+        "x": 390,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_21": {
+      "frame": {
+        "x": 585,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_22": {
+      "frame": {
+        "x": 780,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_23": {
+      "frame": {
+        "x": 975,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_24": {
+      "frame": {
+        "x": 0,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_25": {
+      "frame": {
+        "x": 195,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_26": {
+      "frame": {
+        "x": 390,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_27": {
+      "frame": {
+        "x": 585,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_28": {
+      "frame": {
+        "x": 780,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_29": {
+      "frame": {
+        "x": 975,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_30": {
+      "frame": {
+        "x": 0,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_31": {
+      "frame": {
+        "x": 195,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_32": {
+      "frame": {
+        "x": 390,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_33": {
+      "frame": {
+        "x": 585,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_34": {
+      "frame": {
+        "x": 780,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "dwarf_35": {
+      "frame": {
+        "x": 975,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    }
+  },
+  "animations": {
+    "leap_slam": [
+      "dwarf_00",
+      "dwarf_01",
+      "dwarf_02",
+      "dwarf_03",
+      "dwarf_04",
+      "dwarf_05",
+      "dwarf_06",
+      "dwarf_07",
+      "dwarf_08",
+      "dwarf_09",
+      "dwarf_10"
+    ],
+    "lift_transition": [
+      "dwarf_11",
+      "dwarf_12",
+      "dwarf_13",
+      "dwarf_14",
+      "dwarf_15",
+      "dwarf_16",
+      "dwarf_17",
+      "dwarf_18",
+      "dwarf_19",
+      "dwarf_20",
+      "dwarf_21",
+      "dwarf_22"
+    ],
+    "horizontal_cleave": [
+      "dwarf_23",
+      "dwarf_24",
+      "dwarf_25",
+      "dwarf_26",
+      "dwarf_27",
+      "dwarf_28",
+      "dwarf_29"
+    ],
+    "guard_recover": [
+      "dwarf_30",
+      "dwarf_31",
+      "dwarf_32",
+      "dwarf_33",
+      "dwarf_34",
+      "dwarf_35"
+    ],
+    "combo_chain": [
+      "dwarf_00",
+      "dwarf_01",
+      "dwarf_02",
+      "dwarf_03",
+      "dwarf_04",
+      "dwarf_05",
+      "dwarf_06",
+      "dwarf_07",
+      "dwarf_08",
+      "dwarf_09",
+      "dwarf_10",
+      "dwarf_11",
+      "dwarf_12",
+      "dwarf_13",
+      "dwarf_14",
+      "dwarf_15",
+      "dwarf_16",
+      "dwarf_17",
+      "dwarf_18",
+      "dwarf_19",
+      "dwarf_20",
+      "dwarf_21",
+      "dwarf_22",
+      "dwarf_23",
+      "dwarf_24",
+      "dwarf_25",
+      "dwarf_26",
+      "dwarf_27",
+      "dwarf_28",
+      "dwarf_29",
+      "dwarf_30",
+      "dwarf_31",
+      "dwarf_32",
+      "dwarf_33",
+      "dwarf_34",
+      "dwarf_35"
+    ]
+  },
+  "hitboxes": {
+    "dwarf_05": {
+      "x": 98,
+      "y": 156,
+      "w": 88,
+      "h": 91,
+      "damage": 35
+    },
+    "dwarf_06": {
+      "x": 98,
+      "y": 156,
+      "w": 88,
+      "h": 91,
+      "damage": 35
+    },
+    "dwarf_07": {
+      "x": 98,
+      "y": 156,
+      "w": 88,
+      "h": 91,
+      "damage": 35
+    },
+    "dwarf_25": {
+      "x": 83,
+      "y": 117,
+      "w": 107,
+      "h": 110,
+      "damage": 28
+    },
+    "dwarf_26": {
+      "x": 83,
+      "y": 117,
+      "w": 107,
+      "h": 110,
+      "damage": 28
+    },
+    "dwarf_27": {
+      "x": 83,
+      "y": 117,
+      "w": 107,
+      "h": 110,
+      "damage": 28
+    }
+  },
+  "meta": {
+    "image": "folha-transparente.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1170,
+      "h": 1560
+    },
+    "scale": "1",
+    "cols": 6,
+    "rows": 6,
+    "frameCount": 36,
+    "note": "Folha real 1170x1560, quadros 195x260 (atlas enviado dizia 1200x1200/200x200); coordenadas ajustadas proporcionalmente."
+  }
+}

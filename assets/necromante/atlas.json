@@ -1,0 +1,852 @@
+{
+  "frames": {
+    "necromancer_00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_01": {
+      "frame": {
+        "x": 195,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_02": {
+      "frame": {
+        "x": 390,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_03": {
+      "frame": {
+        "x": 585,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_04": {
+      "frame": {
+        "x": 780,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_05": {
+      "frame": {
+        "x": 975,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_06": {
+      "frame": {
+        "x": 0,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_07": {
+      "frame": {
+        "x": 195,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_08": {
+      "frame": {
+        "x": 390,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_09": {
+      "frame": {
+        "x": 585,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_10": {
+      "frame": {
+        "x": 780,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_11": {
+      "frame": {
+        "x": 975,
+        "y": 260,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_12": {
+      "frame": {
+        "x": 0,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_13": {
+      "frame": {
+        "x": 195,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_14": {
+      "frame": {
+        "x": 390,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_15": {
+      "frame": {
+        "x": 585,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_16": {
+      "frame": {
+        "x": 780,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_17": {
+      "frame": {
+        "x": 975,
+        "y": 520,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_18": {
+      "frame": {
+        "x": 0,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_19": {
+      "frame": {
+        "x": 195,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_20": {
+      "frame": {
+        "x": 390,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_21": {
+      "frame": {
+        "x": 585,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_22": {
+      "frame": {
+        "x": 780,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_23": {
+      "frame": {
+        "x": 975,
+        "y": 780,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_24": {
+      "frame": {
+        "x": 0,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_25": {
+      "frame": {
+        "x": 195,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_26": {
+      "frame": {
+        "x": 390,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_27": {
+      "frame": {
+        "x": 585,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_28": {
+      "frame": {
+        "x": 780,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_29": {
+      "frame": {
+        "x": 975,
+        "y": 1040,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_30": {
+      "frame": {
+        "x": 0,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_31": {
+      "frame": {
+        "x": 195,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_32": {
+      "frame": {
+        "x": 390,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_33": {
+      "frame": {
+        "x": 585,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_34": {
+      "frame": {
+        "x": 780,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    },
+    "necromancer_35": {
+      "frame": {
+        "x": 975,
+        "y": 1300,
+        "w": 195,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 195,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 195,
+        "h": 260
+      }
+    }
+  },
+  "animations": {
+    "idle_hover": [
+      "necromancer_00",
+      "necromancer_01",
+      "necromancer_02",
+      "necromancer_03",
+      "necromancer_04",
+      "necromancer_05"
+    ],
+    "wind_up": [
+      "necromancer_06",
+      "necromancer_07",
+      "necromancer_08",
+      "necromancer_09",
+      "necromancer_10",
+      "necromancer_11"
+    ],
+    "spell_cast": [
+      "necromancer_12",
+      "necromancer_13",
+      "necromancer_14",
+      "necromancer_15",
+      "necromancer_16",
+      "necromancer_17"
+    ],
+    "soul_burst": [
+      "necromancer_18",
+      "necromancer_19",
+      "necromancer_20",
+      "necromancer_21",
+      "necromancer_22",
+      "necromancer_23"
+    ],
+    "channeling": [
+      "necromancer_24",
+      "necromancer_25",
+      "necromancer_26",
+      "necromancer_27",
+      "necromancer_28",
+      "necromancer_29"
+    ],
+    "recovery": [
+      "necromancer_30",
+      "necromancer_31",
+      "necromancer_32",
+      "necromancer_33",
+      "necromancer_34",
+      "necromancer_35"
+    ],
+    "full_attack_sequence": [
+      "necromancer_00",
+      "necromancer_01",
+      "necromancer_02",
+      "necromancer_03",
+      "necromancer_04",
+      "necromancer_05",
+      "necromancer_06",
+      "necromancer_07",
+      "necromancer_08",
+      "necromancer_09",
+      "necromancer_10",
+      "necromancer_11",
+      "necromancer_12",
+      "necromancer_13",
+      "necromancer_14",
+      "necromancer_15",
+      "necromancer_16",
+      "necromancer_17",
+      "necromancer_18",
+      "necromancer_19",
+      "necromancer_20",
+      "necromancer_21",
+      "necromancer_22",
+      "necromancer_23",
+      "necromancer_24",
+      "necromancer_25",
+      "necromancer_26",
+      "necromancer_27",
+      "necromancer_28",
+      "necromancer_29",
+      "necromancer_30",
+      "necromancer_31",
+      "necromancer_32",
+      "necromancer_33",
+      "necromancer_34",
+      "necromancer_35"
+    ]
+  },
+  "projectiles": {
+    "necromancer_15": {
+      "spawn_x": 136,
+      "spawn_y": 124,
+      "type": "spectral_orb",
+      "speed": 450
+    },
+    "necromancer_16": {
+      "spawn_x": 146,
+      "spawn_y": 124,
+      "type": "spectral_beam",
+      "speed": 600
+    },
+    "necromancer_19": {
+      "spawn_x": 136,
+      "spawn_y": 130,
+      "type": "soul_burst",
+      "speed": 350
+    },
+    "necromancer_20": {
+      "spawn_x": 136,
+      "spawn_y": 130,
+      "type": "soul_burst",
+      "speed": 350
+    }
+  },
+  "meta": {
+    "image": "folha-original.jpg",
+    "transparentImage": "folha-transparente.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1170,
+      "h": 1560
+    },
+    "scale": "1",
+    "cols": 6,
+    "rows": 6,
+    "frameCount": 36,
+    "note": "Atlas ajustado a folha real 1170x1560 (quadros 195x260); o JSON enviado assumia 1200x1200/200x200."
+  }
+}

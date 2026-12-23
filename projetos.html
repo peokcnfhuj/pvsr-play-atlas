@@ -25,6 +25,34 @@ h2{font-size:clamp(26px,5vw,42px);margin-bottom:18px}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line);margin-bottom:16px;background:#000}.soon{color:var(--gold2);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin-top:14px;display:block}.open{color:var(--gold2);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin-top:14px;display:block}
 footer{padding:48px 0 36px;text-align:center;color:var(--mut);font-size:12px;letter-spacing:2px;text-transform:uppercase}
 @media(max-width:560px){.grid{grid-template-columns:1fr}.hero{padding-top:38px}.brand{font-size:12px}}
+
+/* Animação das coisas acendendo — só luz, sem mudar conteúdo */
+@keyframes acendeTitulo{0%{opacity:.25;text-shadow:0 0 0 rgba(212,175,55,0);filter:brightness(.65)}55%{opacity:1;text-shadow:0 0 26px rgba(243,210,122,.75),0 0 64px rgba(212,175,55,.35);filter:brightness(1.18)}100%{opacity:1;text-shadow:0 0 12px rgba(212,175,55,.28);filter:brightness(1)}}
+@keyframes varreLuz{0%{transform:translateX(-130%) skewX(-18deg);opacity:0}18%{opacity:1}100%{transform:translateX(240%) skewX(-18deg);opacity:0}}
+@keyframes pulsoSuave{0%,100%{box-shadow:0 0 0 rgba(212,175,55,0)}50%{box-shadow:0 0 18px rgba(212,175,55,.20)}}
+.hero .eyebrow,.hero h1,.hero .sub{animation:acendeTitulo 1.6s ease-out both}
+.hero h1{animation-delay:.12s}.hero .sub{animation-delay:.3s}
+.brand,.back{animation:acendeTitulo 1.3s ease-out both}
+.card{position:relative;overflow:hidden;transition:border-color .45s ease,transform .45s ease,opacity .9s ease}
+.card::after{content:"";position:absolute;top:0;bottom:0;left:0;width:42%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(243,210,122,.16),rgba(255,236,180,.28),transparent);transform:translateX(-130%) skewX(-18deg);opacity:0}
+html.acendendo .card,html.acendendo section .kicker,html.acendendo section h2{opacity:.25}
+html.acendendo .card{transform:translateY(16px)}
+html.acendendo .card.aceso,html.acendendo section .kicker.aceso,html.acendendo section h2.aceso{opacity:1;transition-delay:var(--d,0s)}
+html.acendendo .card.aceso{transform:translateY(0);border-color:rgba(212,175,55,.55);box-shadow:0 0 18px rgba(212,175,55,.16)}
+html.acendendo .card.aceso::after{animation:varreLuz 1.25s ease-out var(--d,0s) both}
+.card img{transition:opacity 1s ease,border-color .8s ease}
+html.acendendo .card img{opacity:.45}
+html.acendendo .card.aceso img{opacity:1;border-color:rgba(243,210,122,.65);box-shadow:0 0 18px rgba(212,175,55,.20);transition-delay:var(--d,0s)}
+.card h3,.card .tag,.card .open,.card .soon{transition:text-shadow .8s ease,color .8s ease}
+html.acendendo .card.aceso h3{text-shadow:0 0 14px rgba(243,210,122,.35);transition-delay:var(--d,0s)}
+html.acendendo .card.aceso .tag,html.acendendo .card.aceso .open,html.acendendo .card.aceso .soon{text-shadow:0 0 12px rgba(212,175,55,.65);transition-delay:var(--d,0s)}
+section h2.aceso{animation:acendeTitulo 1.4s ease-out both}
+.card:hover,.card:focus-visible{border-color:var(--gold2);box-shadow:0 0 0 1px rgba(243,210,122,.25),0 14px 38px rgba(0,0,0,.5),0 0 34px rgba(212,175,55,.30)}
+.card:hover img,.card:active img{border-color:var(--gold2)}
+.card:active{border-color:var(--gold2);box-shadow:0 0 36px rgba(212,175,55,.38)}
+.back:hover,.back:active{border-color:var(--gold2);box-shadow:0 0 22px rgba(212,175,55,.35);text-shadow:0 0 12px rgba(243,210,122,.8)}
+footer{animation:acendeTitulo 1.8s ease-out both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html.acendendo .card,html.acendendo section .kicker,html.acendendo section h2{opacity:1;transform:none}}
 </style></head><body>
 <header><div class="wrap nav"><div class="brand">PVSR PLAY<small>BY PVSR HOLDING TECH</small></div><a class="back" href="index.html">Atlas</a></div></header>
 <main class="wrap">
@@ -88,4 +116,25 @@ footer{padding:48px 0 36px;text-align:center;color:var(--mut);font-size:12px;let
 </div></section>
 </main>
 <footer>PVSR PLAY BY PVSR HOLDING TECH — Pedro Reis</footer>
+
+<script>
+(function(){
+  var reduz=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var alvos=document.querySelectorAll('.card,section .kicker,section h2');
+  if(reduz||!('IntersectionObserver' in window)){return;}
+  document.documentElement.classList.add('acendendo');
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('aceso');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  alvos.forEach(function(el,i){
+    el.style.setProperty('--d',((i%4)*0.09)+'s');
+    io.observe(el);
+  });
+})();
+</script>
 </body></html>

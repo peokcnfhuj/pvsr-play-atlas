@@ -439,6 +439,8 @@ footer{line-height:1.8}
 <div id="accountBody"></div></div></div>
 <div class="toast" id="toast"></div><div class="dl" id="dl"><div class="dl-card"><div class="dl-ico" id="dlIco"></div><div class="dl-stage" id="dlStage">Baixando</div><h2 id="dlName"></h2><div class="dl-bar"><i id="dlFill"></i></div><div class="dl-pct" id="dlPct">0%</div><div class="dl-sub" id="dlSub">Preparando seu jogo completo…</div></div></div>
 
+<script>window.PV_SUPABASE={url:'',anonKey:''};</script>
+<script src="playverse-supabase.js"></script>
 <script>
 const CATALOG=[
 {id:'goetia',n:"ars'goetia Reino das sombras",sub:'Jogo completo • Ação e aventura',c:'Jogos',i:'😈',g:'linear-gradient(140deg,#4c1d95,#991b1b 70%)',d:'O jogo completo do Reino das sombras: fases, daemons, portais, moedas e chefões, jogável direto no celular.',u:'https://projetos-3d-nu.vercel.app/goetia-godot-v5-4-test/',contents:[['Fases 1 a 3 — Reino das sombras','Comece aqui: o início completo do jogo','https://projetos-3d-nu.vercel.app/goetia-godot-v5-4-test/'],['Fase 4 — Santuário do Eclipse','Continuação do jogo completo','https://pedro-alice.vercel.app/goetia-fase4/?stage=4'],['Fase 5 extra','Selos do portal: Lua, Eclipse e Sol','https://pedro-alice.vercel.app/goetia-fase5/'],['Fase 6 extra — O Covil de Andras','Andras, cultista, ave demônio e moedas','https://pedro-alice.vercel.app/goetia-fase6-neon/']],pwa:'instalar/goetia/',dev:'Pedro Reis',tags:['Ação','Aventura','Sombrio'],cover:'cover-1.webp'},
@@ -459,7 +461,8 @@ let filter='Para Você',query='';
 const $=id=>document.getElementById(id);
 const approved=()=>JSON.parse(localStorage.getItem('pvsrApproved')||'[]');
 const pendingL=()=>JSON.parse(localStorage.getItem('pvsrPending')||'[]');
-const all=()=>[...CATALOG,...approved()];
+let remoteApproved=[];
+const all=()=>window.PVBackend?PVBackend.mergeCatalog(CATALOG,remoteApproved,approved()):[...CATALOG,...approved()];
 const ratings=()=>JSON.parse(localStorage.getItem('pvsrRatings')||'{}');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',3200)}
@@ -541,17 +544,34 @@ $('detail').classList.add('open');$('detail').scrollTop=0;document.body.style.ov
 }
 function closeDetail(){$('detail').classList.remove('open');document.body.style.overflow=''}
 function shareApp(id){const a=all().find(x=>x.id===id);if(navigator.share)navigator.share({title:a.n,text:a.n+' na Play Verse',url:a.u});else{navigator.clipboard&&navigator.clipboard.writeText(a.u);toast('Link copiado!')}}
-function rate(id,s){const r=ratings();r[id]=s;localStorage.setItem('pvsrRatings',JSON.stringify(r));render();openApp(id);toast('Avaliação salva ★'+s)}
+function rate(id,s){const r=ratings();r[id]=s;localStorage.setItem('pvsrRatings',JSON.stringify(r));if(window.PVBackend)PVBackend.queueSync(loadState());render();openApp(id);toast('Avaliação salva ★'+s)}
 function closeM(id){$(id).classList.remove('open')}
 function openPublish(){$('publish').classList.add('open')}
 function openAdmin(){$('admin').classList.add('open');renderAdmin()}
-function renderAdmin(){const p=pendingL();
+async function renderAdmin(){
+if(window.PVBackend&&PVBackend.isEnabled()){
+ const st=PVBackend.status();
+ if(!st.user){$('pending').innerHTML='<p class="meta" style="padding:14px 0">Entre com a conta do ADM para ver a fila.</p>'}
+ else if(st.isAdmin){const r=await PVBackend.fetchPendingForAdmin();
+  $('pending').innerHTML=r.ok&&r.items.length?r.items.map(a=>`<div class="li"><div class="ico" style="background:${a.g}">${a.i}</div><div class="in"><b>${esc(a.n)}</b><div class="sub">${esc(a.c)} • ${esc(a.dev)} • ${esc(a.contactEmail||'')} • ${esc(a.u)}</div></div><button class="pill" onclick="approveRemote('${a.submissionId}')">Aprovar</button><button class="pill" onclick="rejectRemote('${a.submissionId}')">Recusar</button></div>`).join(''):'<p class="meta" style="padding:14px 0">Nenhum envio aguardando.</p>'}
+ else{$('pending').innerHTML='<p class="meta" style="padding:14px 0">A fila de aprovação é só do ADM. Seus envios estão abaixo.</p>'}
+ const mine=await PVBackend.fetchMySubmissions();
+ $('mine').innerHTML=mine.ok&&mine.items.length?mine.items.map(a=>`<div class="li">${a.status==='approved'?'✅':a.status==='rejected'?'❌':'⏳'} <b>${esc(a.n)}</b><span class="sub">${a.status==='approved'?'publicado':a.status==='rejected'?'recusado':'aguardando aprovação'}</span></div>`).join(''):'<p class="meta" style="padding:14px 0">Nenhum envio ainda.</p>';
+ return}
+const p=pendingL();
 $('pending').innerHTML=p.length?p.map((a,i)=>`<div class="li"><div class="ico" style="background:${a.g}">${a.i}</div><div class="in"><b>${esc(a.n)}</b><div class="sub">${esc(a.c)} • ${esc(a.dev)} • ${esc(a.u)}</div></div><button class="pill" onclick="approve(${i})">Aprovar</button><button class="pill" onclick="reject(${i})">Recusar</button></div>`).join(''):'<p class="meta" style="padding:14px 0">Nenhum envio aguardando.</p>';
 $('mine').innerHTML=[...approved().map(a=>`<div class="li">✅ <b>${esc(a.n)}</b><span class="sub">publicado</span></div>`),...p.map(a=>`<div class="li">⏳ <b>${esc(a.n)}</b><span class="sub">aguardando aprovação</span></div>`)].join('')||'<p class="meta" style="padding:14px 0">Nenhum envio ainda.</p>'}
+async function approveRemote(id){const r=await PVBackend.reviewSubmission(id,'approved');toast(r.ok?'Aprovado e publicado!':r.error);render();renderAdmin()}
+async function rejectRemote(id){const r=await PVBackend.reviewSubmission(id,'rejected');toast(r.ok?'Envio recusado.':r.error);renderAdmin()}
 function approve(i){const p=pendingL(),a=p.splice(i,1)[0],ap=approved();ap.push(a);localStorage.setItem('pvsrPending',JSON.stringify(p));localStorage.setItem('pvsrApproved',JSON.stringify(ap));render();renderAdmin();toast('Aprovado e publicado!')}
 function reject(i){const p=pendingL();p.splice(i,1);localStorage.setItem('pvsrPending',JSON.stringify(p));renderAdmin();toast('Envio recusado.')}
 let coverData='';$('pCover').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>coverData=r.result;r.readAsDataURL(f)};
-$('pubForm').onsubmit=e=>{e.preventDefault();
+$('pubForm').onsubmit=async e=>{e.preventDefault();
+if(window.PVBackend&&PVBackend.isEnabled()){
+ if(!PVBackend.status().user){toast('Entre na sua conta para publicar e acompanhar a aprovação.');closeM('publish');openAccount();return}
+ const r=await PVBackend.submitApp({dev:$('pDev').value,email:$('pEmail').value,name:$('pName').value,cat:$('pCat').value,price:$('pPrice').value,icon:$('pIcon').value,desc:$('pDesc').value,url:$('pUrl').value,coverData:coverData});
+ if(!r.ok)return toast(r.error);
+ closeM('publish');e.target.reset();coverData='';toast(r.warning||'Enviado! Entra na loja após aprovação do ADM.');return}
 const a={id:'u'+Date.now(),n:$('pName').value,sub:$('pCat').value,c:$('pCat').value,i:$('pIcon').value||'🎮',g:'linear-gradient(140deg,#1e3a8a,#7c3aed)',d:$('pDesc').value,u:$('pUrl').value,dev:$('pDev').value,price:$('pPrice').value,cover:coverData};
 const p=pendingL();p.push(a);localStorage.setItem('pvsrPending',JSON.stringify(p));closeM('publish');toast('Enviado! Entra após aprovação do ADM.');e.target.reset();coverData=''};
 document.querySelectorAll('.modal').forEach(m=>m.onclick=e=>{if(e.target===m)m.classList.remove('open')});
@@ -560,13 +580,13 @@ document.querySelectorAll('.modal').forEach(m=>m.onclick=e=>{if(e.target===m)m.c
    Estruturado para Supabase: preencha SUPABASE_URL/ANON_KEY no lançamento
    e troque loadState/saveState por chamadas REST/Auth do Supabase.
    Neste teste, os dados ficam salvos neste aparelho, por conta. */
-const SUPABASE={url:'',anonKey:''};
+const SUPABASE=window.PV_SUPABASE||{url:'',anonKey:''};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){localStorage.setItem(k,JSON.stringify(v))}};
 const session=()=>store.get('pvSession',null);
 const users=()=>store.get('pvUsers',{});
 function stateKey(){const u=session();return 'pvState:'+(u?u.email:'visitante')}
 function loadState(){return store.get(stateKey(),{installed:[],favs:[],hist:[],progress:{},ratings:{}})}
-function saveState(st){store.set(stateKey(),st)}
+function saveState(st){store.set(stateKey(),st);if(window.PVBackend)PVBackend.queueSync(st)}
 async function hash(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('pv:'+t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 const isInstalled=id=>loadState().installed.includes(id);
 const isFav=id=>loadState().favs.includes(id);
@@ -628,17 +648,25 @@ $('accountBody').innerHTML=u?`<div class="prof"><div class="avatar2">${esc(u.nom
 :`<h2>Sua conta Play Verse</h2><p class="meta">Salve biblioteca, instalados, favoritos, avaliações, progresso e histórico.</p>
 <form id="accForm"><label>Nome</label><input id="accNome" placeholder="Seu nome">
 <label>E-mail*</label><input required type="email" id="accEmail">
-<label>Senha*</label><input required type="password" id="accSenha" minlength="4">
+<label>Senha*</label><input required type="password" id="accSenha" minlength="6">
 <button class="btn" style="width:100%;margin-top:18px">Entrar / Criar conta</button></form>
 <p class="meta" style="margin-top:12px">Primeiro acesso cria a conta automaticamente.</p>`;
 $('account').classList.add('open');
 const f=$('accForm');if(f)f.onsubmit=async e=>{e.preventDefault();
-const email=$('accEmail').value.trim().toLowerCase(),nome=$('accNome').value.trim(),h=await hash($('accSenha').value),us=users();
+const email=$('accEmail').value.trim().toLowerCase(),nome=$('accNome').value.trim();
+if(window.PVBackend&&PVBackend.isEnabled()){
+ let r=await PVBackend.signIn(email,$('accSenha').value);
+ if(!r.ok&&nome)r=await PVBackend.signUp(email,$('accSenha').value,nome);
+ if(!r.ok)return toast(r.error);
+ if(r.needsConfirmation)return toast('Conta criada! Confirme pelo link no seu e-mail e entre. (Se já tinha conta, a senha estava errada.)');
+ toast('Bem-vindo, '+((r.user&&r.user.nome)||nome)+'!');closeM('account');renderMine();render();return}
+const h=await hash($('accSenha').value),us=users();
 if(us[email]&&us[email].h!==h)return toast('Senha incorreta para esta conta.');
 if(!us[email]){if(!nome)return toast('Informe seu nome para criar a conta.');us[email]={nome,h};store.set('pvUsers',us);toast('✓ Conta criada. Bem-vindo, '+nome+'!')}
 else toast('Bem-vindo de volta, '+us[email].nome+'!');
 store.set('pvSession',{email,nome:us[email].nome});closeM('account');renderMine()}}
-function logout(){localStorage.removeItem('pvSession');closeM('account');toast('Você saiu da conta.');renderMine()}
+function logout(){localStorage.removeItem('pvSession');if(window.PVBackend)PVBackend.signOut();closeM('account');toast('Você saiu da conta.');renderMine()}
 render();
+if(window.PVBackend)PVBackend.init({onCatalog:apps=>{remoteApproved=apps;render();renderMine()},onState:()=>{render();renderMine()},onAuth:()=>{renderMine()}});
 const _q=new URLSearchParams(location.search);if(_q.get("app"))openApp(_q.get("app"));if(_q.get("dl"))setTimeout(()=>downloadAnim(all().find(x=>x.id===_q.get("dl"))),400);
 </script></body></html>

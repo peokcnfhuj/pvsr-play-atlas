@@ -1,0 +1,13 @@
+# PVSR PLAY
+
+> PVSR PLAY é a apresentação pública do projeto PVSR PLAY em português, com visão dos recursos, projetos e próximos passos para conhecer a plataforma.
+
+## Páginas principais
+- [Início](https://pvsr-play-atlas.vercel.app/)
+- [sobre.html](https://pvsr-play-atlas.vercel.app/sobre.html)
+- [blog.html](https://pvsr-play-atlas.vercel.app/blog.html)
+- [contato.html](https://pvsr-play-atlas.vercel.app/contato.html)
+- [privacidade.html](https://pvsr-play-atlas.vercel.app/privacidade.html)
+- [termos.html](https://pvsr-play-atlas.vercel.app/termos.html)
+
+Atualizado em 30/12/2026.

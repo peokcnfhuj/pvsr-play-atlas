@@ -11,3 +11,5 @@
 - [termos.html](https://pvsr-play-atlas.vercel.app/termos.html)
 
 Atualizado em 30/12/2026.
+
+- Novidades 02/01/2027: exploração do ars'goetia em teste (em otimização) e Cartógrafo no Godot em produção — https://pvsr-play-atlas.vercel.app/novidades.html
